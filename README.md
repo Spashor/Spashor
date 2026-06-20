@@ -1,16 +1,13 @@
-## Hi there 👋
+### 👋 Enzo Ametrano — Gründer von [Skalenta](https://skalenta.io)
 
-<!--
-**Spashor/Spashor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Das Problem:** Cloud- und DevOps-Operations skalieren mit Headcount, nicht
+mit Automatisierung. Teams verbringen die Hälfte ihrer Zeit mit Routine und
+Incident-Firefighting — OPEX steigt linear, MTTR bleibt hoch, Compliance
+(DORA, NIS-2, EU AI Act, CRA) wird zur manuellen Dauerlast.
 
-Here are some ideas to get you started:
+**Was ich löse:** Skalenta automatisiert den Betrieb messbar — überwachen,
+Ursachen finden, beheben, dokumentieren. Typische Ergebnisse: **−33 % OPEX,
+−45 % MTTR, Amortisation in ~90 Tagen**, Audit-Trails by Design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+20+ Jahre Softwareentwicklung & DevOps. Mein Prinzip: was sich
+reproduzieren lässt, gehört automatisiert.
